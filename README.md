@@ -42,9 +42,9 @@ The application works with three main tables:
 - **Body**:
 ```json
 {
-  "name": "John Doe",
-  "regNo": "REG12347",
-  "email": "john@example.com"
+  "name": "Shivarudrappa",
+  "regNo": "1RF22CS103",
+  "email": "rvit22bcs079.rvitm@rvei.edu.in"
 }
 ```
 
